@@ -4781,6 +4781,10 @@ var app = (function () {
         url: "https://soundcloud.com/user-452666004/touhou-20-fossilized-506844808?in=user-452666004/sets/touhou-20-ost-trial",
         answer: "TH20 FW - Four-Color Labyrinth (フォーカラーラビリンス)"
     },
+    {
+        url: "https://soundcloud.com/user-169674116/track05",
+        answer: "TH8 IN - Retribution for the Eternal Night ~ Imperishable Night (永夜の報い ～ Imperishable Night)"
+    },
         ],
         Pn
       ).subscribe,
