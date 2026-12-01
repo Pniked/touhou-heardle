@@ -4785,6 +4785,10 @@ var app = (function () {
         url: "https://soundcloud.com/user-169674116/track05",
         answer: "TH8 IN - Retribution for the Eternal Night ~ Imperishable Night (永夜の報い ～ Imperishable Night)"
     },
+    {
+        url: "https://soundcloud.com/user-169674116/track07",
+        answer: "TH17 WBaWC - The Lamentations Known Only to Jizo (地蔵だけが知る哀嘆)"
+    },
         ],
         Pn
       ).subscribe,
