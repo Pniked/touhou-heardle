@@ -4789,6 +4789,10 @@ var app = (function () {
         url: "https://soundcloud.com/user-169674116/track07",
         answer: "TH17 WBaWC - The Lamentations Known Only to Jizo (地蔵だけが知る哀嘆)"
     },
+    {
+        url: "https://soundcloud.com/user-169674116/track29",
+        answer: "TH3 PoDD - Tabula rasa ~ The Empty Girl (Tabula rasa ～ 空白少女)"
+    },
         ],
         Pn
       ).subscribe,
