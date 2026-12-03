@@ -4793,6 +4793,10 @@ var app = (function () {
         url: "https://soundcloud.com/user-169674116/track29",
         answer: "TH3 PoDD - Tabula rasa ~ The Empty Girl (Tabula rasa ～ 空白少女)"
     },
+    {
+        url: "https://soundcloud.com/kazamis-other-music-alt/voile-the-magic-library?in=yuli0/sets/all-touhou-ost",
+        answer: "TH6 EoSD - Voile, the Magic Library (ヴワル魔法図書館)"
+    },
         ],
         Pn
       ).subscribe,
