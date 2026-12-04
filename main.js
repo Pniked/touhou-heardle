@@ -678,6 +678,16 @@ var app = (function () {
  "TH20 FW - Unchanging Daily Life (不変の日常)",
  "TH20 FW - Beloved Daily Life (愛おしき日常)",
  "TH20 FW - To a World With Life and Death (生と死のある世界へ)",
+ //TJD
+ "Vol.10 TJD - Dawn Breaks on Tanabatazaka (七夕坂に朝が来る)",
+ "Vol.10 TJD - Tinker Bell's Inequality (不等式のティンカーベル)",
+ "Vol.10 TJD - Smoking Dragon (スモーキングドラゴン)",
+ "Vol.10 TJD - Mugen Noh ~ Taboo Marionette (夢幻能　～ Taboo Marionette)",
+ "Vol.10 TJD - Crazy Backup Dancers (クレイジーバックダンサーズ)",
+ "Vol.10 TJD - Yorimashi Between Dreams and Reality ~ Necro-Fantasia (憑坐は夢と現の間に　～ Necro-Fantasia)",
+ "Vol.10 TJD - The Lonely Road of Hitachi (ひとりぼっちの常陸行路)",   
+ "Vol.10 TJD - The Lamentations Known Only to Jizo (地蔵だけが知る哀嘆)",
+ "Vol.10 TJD - Ghosts Exist Even When It's Not Night (夜じゃなくてもお化けはいるから)",
  //DiPP
  "Vol.1 DiPP - Legend of Hourai (蓬莱伝説)",
  "Vol.1 DiPP - Dichromatic Lotus Butterfly ~ Red and White (二色蓮花蝶　～ Red and White)",
@@ -787,16 +797,6 @@ var app = (function () {
  //RCS
  "Vol.9.5 RCS - The Wolves of Nanatsuishi Dash to Seize the Clouds (七ツ石の狼、雲を取りに駆ける)",
  "Vol.9.5 RCS - Illusionary White Traveler (幻想のホワイトトラベラー)",
- //TJD
- "Vol.10 TJD - Dawn Breaks on Tanabatazaka (七夕坂に朝が来る)",
- "Vol.10 TJD - Tinker Bell's Inequality (不等式のティンカーベル)",
- "Vol.10 TJD - Smoking Dragon (スモーキングドラゴン)",
- "Vol.10 TJD - Mugen Noh ~ Taboo Marionette (夢幻能　～ Taboo Marionette)",
- "Vol.10 TJD - Crazy Backup Dancers (クレイジーバックダンサーズ)",
- "Vol.10 TJD - Yorimashi Between Dreams and Reality ~ Necro-Fantasia (憑坐は夢と現の間に　～ Necro-Fantasia)",
- "Vol.10 TJD - The Lonely Road of Hitachi (ひとりぼっちの常陸行路)",   
- "Vol.10 TJD - The Lamentations Known Only to Jizo (地蔵だけが知る哀嘆)",
- "Vol.10 TJD - Ghosts Exist Even When It's Not Night (夜じゃなくてもお化けはいるから)",
  //AUiR
  "Vol.11 AUiR - A Pretty and Pleasant Crime (美しく心地の良い犯罪)",
  "Vol.11 AUiR - Nara Otherworld Park (奈良異界公園)",
