@@ -4801,6 +4801,10 @@ var app = (function () {
         url: "https://soundcloud.com/user-169674116/track48",
         answer: "Vol.10 TJD - Ghosts Exist Even When It's Not Night (夜じゃなくてもお化けはいるから)"
     },
+    {
+        url: "https://soundcloud.com/user-169674116/track57",
+        answer: "TH13 TD - Shoutoku Legend ~ True Administrator (聖徳伝説 ～ True Administrator)"
+    },
         ],
         Pn
       ).subscribe,
