@@ -4805,6 +4805,10 @@ var app = (function () {
         url: "https://soundcloud.com/user-169674116/track57",
         answer: "TH13 TD - Shoutoku Legend ~ True Administrator (聖徳伝説 ～ True Administrator)"
     },
+    {
+        url: "https://soundcloud.com/user-169674116/track65",
+        answer: "TH11 SA - Solar Sect of Mystic Wisdom ~ Nuclear Fusion (霊知の太陽信仰 ～ Nuclear Fusion)"
+    },
         ],
         Pn
       ).subscribe,
