@@ -4813,6 +4813,10 @@ var app = (function () {
         url: "https://soundcloud.com/user-169674116/track14",
         answer: "TH13.5 HM - Futatsuiwa from Gensokyo (幻想郷の二ッ岩)"
     },
+    {
+        url: "https://soundcloud.com/user-169674116/track15",
+        answer: "TH12 UFO - The Tiger-Patterned Bishamonten (虎柄の毘沙門天)"
+    },
         ],
         Pn
       ).subscribe,
