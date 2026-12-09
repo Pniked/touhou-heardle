@@ -4817,6 +4817,10 @@ var app = (function () {
         url: "https://soundcloud.com/user-169674116/track15",
         answer: "TH12 UFO - The Tiger-Patterned Bishamonten (虎柄の毘沙門天)"
     },
+    {
+        url: "https://soundcloud.com/user-169674116/track24",
+        answer: "TH17 WBaWC - The Stone Baby and the Submerged Bovine (石の赤子と水中の牛)"
+    },
         ],
         Pn
       ).subscribe,
