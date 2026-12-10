@@ -4821,6 +4821,10 @@ var app = (function () {
         url: "https://soundcloud.com/user-169674116/track24",
         answer: "TH17 WBaWC - The Stone Baby and the Submerged Bovine (石の赤子と水中の牛)"
     },
+    {
+        url: "https://soundcloud.com/user-169674116/track26",
+        answer: "TH12.8 GFW - Staking Your Life on a Prank (いたずらに命をかけて)"
+    },
         ],
         Pn
       ).subscribe,
