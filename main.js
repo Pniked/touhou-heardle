@@ -4825,6 +4825,10 @@ var app = (function () {
         url: "https://soundcloud.com/user-169674116/track26",
         answer: "TH12.8 GFW - Staking Your Life on a Prank (いたずらに命をかけて)"
     },
+    {
+        url: "https://soundcloud.com/user-169674116/track28",
+        answer: "TH15.5 AoCF - An Odd Couple (合縁奇縁)"
+    },
         ],
         Pn
       ).subscribe,
