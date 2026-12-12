@@ -4829,6 +4829,10 @@ var app = (function () {
         url: "https://soundcloud.com/user-169674116/track28",
         answer: "TH15.5 AoCF - An Odd Couple (合縁奇縁)"
     },
+    {
+        url: "https://soundcloud.com/user-169674116/track31",
+        answer: "TH18 UM - A Rainbow-Colored World (虹色の世界)"   
+    },
         ],
         Pn
       ).subscribe,
