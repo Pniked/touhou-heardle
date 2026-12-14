@@ -4837,6 +4837,10 @@ var app = (function () {
         url: "https://soundcloud.com/kazamis-other-music-alt/an-eternity-more-transient?in=yuli0/sets/all-touhou-ost",
         answer: "TH6 EoSD - An Eternity More Transient than Scarlet (紅より儚い永遠)"
     },
+    {
+        url: "https://soundcloud.com/user-169674116/track32",
+        answer: "TH10.5 SWR - Heaven of Scarlet Perception (緋想天)"
+    },
         ],
         Pn
       ).subscribe,
