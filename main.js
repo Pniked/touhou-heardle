@@ -4841,6 +4841,10 @@ var app = (function () {
         url: "https://soundcloud.com/user-169674116/track32",
         answer: "TH10.5 SWR - Heaven of Scarlet Perception (緋想天)"
     },
+    {
+        url: "https://soundcloud.com/user-169674116/track37",
+        answer: "TH12.5 DS - Youkai Modern Colony (妖怪モダンコロニー)"
+    },
         ],
         Pn
       ).subscribe,
