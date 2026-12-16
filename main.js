@@ -4849,6 +4849,10 @@ var app = (function () {
         url: "https://soundcloud.com/user-169674116/track51",
         answer: "TH2 SoEW - Bet on Death (死を賭して)"
     },
+    {
+        url: "https://soundcloud.com/user-169674116/track71",
+        answer: "TH17.5 SFW - Memento of All Organisms ~ Memory of Fossil Energy. (有機体全てのメメント ～ Memory of Fossil Energy.)"
+    },
         ],
         Pn
       ).subscribe,
