@@ -4845,6 +4845,10 @@ var app = (function () {
         url: "https://soundcloud.com/user-169674116/track37",
         answer: "TH12.5 DS - Youkai Modern Colony (妖怪モダンコロニー)"
     },
+    {
+        url: "https://soundcloud.com/user-169674116/track51",
+        answer: "TH2 SoEW - Bet on Death (死を賭して)"
+    },
         ],
         Pn
       ).subscribe,
