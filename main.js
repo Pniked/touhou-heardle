@@ -4846,6 +4846,10 @@ var app = (function () {
         answer: "TH12.5 DS - Youkai Modern Colony (妖怪モダンコロニー)"
     },
     {
+        url: "https://soundcloud.com/user-169674116/track46",
+        answer: "TH12.3 UNL - The Legendary Titan (伝説の巨神)"
+    },
+    {
         url: "https://soundcloud.com/user-169674116/track51",
         answer: "TH2 SoEW - Bet on Death (死を賭して)"
     },
