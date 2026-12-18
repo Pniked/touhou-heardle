@@ -4857,6 +4857,34 @@ var app = (function () {
         url: "https://soundcloud.com/user-169674116/track71",
         answer: "TH17.5 SFW - Memento of All Organisms ~ Memory of Fossil Energy. (有機体全てのメメント ～ Memory of Fossil Energy.)"
     },
+    {
+        url: "https://soundcloud.com/kazamis-other-music-alt/lunate-elf?in=yuli0/sets/all-touhou-ost",
+        answer: "TH6 EoSD - Lunate Elf (ルーネイトエルフ)"
+    },
+    {
+        url: "https://soundcloud.com/user-169674116/track12",
+        answer: "TH4 LLS - Arcadian Dream"
+    },
+    {
+        url: "https://soundcloud.com/user-169674116/track15",
+        answer: "TH10 MoF - Akutagawa Ryuunosuke's Kappa ~ Candid Friend (芥川龍之介の河童 ～ Candid Friend)"
+    },
+    {
+        url: "https://soundcloud.com/user-169674116/track24",
+        answer: "TH15.5 AoCF - Possession Flowers in Full Bloom (咲き誇る憑依華)"
+    },
+    {
+        url: "https://soundcloud.com/user-169674116/track19",
+        answer: "TH11 SA - Walking the Streets of a Former Hell (旧地獄街道を行く)"
+    },
+    {
+        url: "https://soundcloud.com/kazamis-other-music-alt/mystical-dream-snow-or-cherry?in=yuli0/sets/all-touhou-ost",
+        answer: "TH7 PCB - Ghostly Dream ~ Snow or Cherry Petal (妖々夢 ～ Snow or Cherry Petal)"
+    },
+    {
+        url: "https://soundcloud.com/user-169674116/track16",
+        answer: "TH14 DDC - Illusionary Joururi (幻想浄瑠璃)"
+    },
         ],
         Pn
       ).subscribe,
