@@ -4885,6 +4885,10 @@ var app = (function () {
         url: "https://soundcloud.com/user-169674116/track16",
         answer: "TH14 DDC - Illusionary Joururi (幻想浄瑠璃)"
     },
+    {
+        url: "https://soundcloud.com/user-169674116/track29",
+        answer: "TH8 IN - Love-Colored Master Spark (恋色マスタースパーク)"
+    },
         ],
         Pn
       ).subscribe,
