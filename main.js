@@ -4889,6 +4889,26 @@ var app = (function () {
         url: "https://soundcloud.com/user-169674116/track29",
         answer: "TH8 IN - Love-Colored Master Spark (恋色マスタースパーク)"
     },
+    {
+        url: "https://soundcloud.com/user-169674116/track34",
+        answer: "TH17 WBaWC - Seraphic Chicken (セラフィックチキン)"
+    },
+    {
+        url: "https://soundcloud.com/user-169674116/track36",
+        answer: "TH7.5 IaMP - Solitary Place (幽境)"
+    },
+    {
+        url: "https://soundcloud.com/user-169674116/track41",
+        answer: "TH13 TD - Youkai's Temple Back Road (妖怪裏参道)"
+    },
+    {
+        url: "https://soundcloud.com/user-169674116/track43",
+        answer: "TH8 IN - Voyage 1970 (ヴォヤージュ1970)"
+    },
+    {
+        url: "https://soundcloud.com/user-169674116/track48",
+        answer: "TH10 MoF - Player's Score (プレイヤーズスコア)"
+    },
         ],
         Pn
       ).subscribe,
