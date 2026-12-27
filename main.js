@@ -4895,7 +4895,7 @@ var app = (function () {
     },
     {
         url: "https://soundcloud.com/user-169674116/track36",
-        answer: "TH7.5 IaMP - Solitary Place (幽境)"
+        answer: "TH7.5 IaMP - The Fabled Land of Onigashima (Arrange) (御伽の国の鬼が島 (Arrange))"
     },
     {
         url: "https://soundcloud.com/user-169674116/track41",
