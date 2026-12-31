@@ -9011,13 +9011,13 @@ var app = (function () {
       startDate: startDate,
     },
     Jt = [
-      "Happy new year! What was your highest streak in 2026?", // FAILED
-      "Happy new year! What was your highest streak in 2026?", // First try
-      "Happy new year! What was your highest streak in 2026?",
-      "Happy new year! What was your highest streak in 2026?",
-      "Happy new year! What was your highest streak in 2026?",
-      "Happy new year! What was your highest streak in 2026?",
-      "Happy new year! What was your highest streak in 2026?", // Sixth try
+      "Thanks for playing! What was your highest streak in 2026?", // FAILED
+      "Thanks for playing! What was your highest streak in 2026?", // First try
+      "Thanks for playing! What was your highest streak in 2026?",
+      "Thanks for playing! What was your highest streak in 2026?",
+      "Thanks for playing! What was your highest streak in 2026?",
+      "Thanks for playing! What was your highest streak in 2026?",
+      "Thanks for playing! What was your highest streak in 2026?", // Sixth try
     ];
   function Kt(t) {
     let n, r;
