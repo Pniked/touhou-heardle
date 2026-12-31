@@ -9011,13 +9011,13 @@ var app = (function () {
       startDate: startDate,
     },
     Jt = [
-      "Maybe next time.", // FAILED
-      "Shouldn't you be youkai hunting with that intuition?", // First try
-      "You're pretty good!?",
-      "Third time's the charm!",
-      "Not bad.",
-      "I understand, sometimes you need to wait for that note to hit.",
-      "Been a while?", // Sixth try
+      "Happy new year! What was your highest streak in 2026?", // FAILED
+      "Happy new year! What was your highest streak in 2026?", // First try
+      "Happy new year! What was your highest streak in 2026?",
+      "Happy new year! What was your highest streak in 2026?",
+      "Happy new year! What was your highest streak in 2026?",
+      "Happy new year! What was your highest streak in 2026?",
+      "Happy new year! What was your highest streak in 2026?", // Sixth try
     ];
   function Kt(t) {
     let n, r;
