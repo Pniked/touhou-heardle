@@ -4909,6 +4909,10 @@ var app = (function () {
         url: "https://soundcloud.com/user-169674116/track48",
         answer: "TH10 MoF - Player's Score (プレイヤーズスコア)"
     },
+    {
+        url: "https://soundcloud.com/kazamis-other-music-alt/paradise-deep-mountain?in=yuli0/sets/all-touhou-ost",
+        answer: "TH7 PCB - Paradise ~ Deep Mountain (無何有の郷 ～ Deep Mountain)"
+    },
         ],
         Pn
       ).subscribe,
